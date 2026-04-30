@@ -1,0 +1,201 @@
+{
+    "users": {
+        "1307812467": {
+            "tid": "1307812467",
+            "accounts": {
+                "0DGG8-GJ5U8-FA576-F2RKQ-FT-ICB": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "0DGG8-GJ5U8-FA576-F2RKQ-FT-ICB",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "city": "🏙 Харьков",
+                    "reg_date": "28.04.2026 21:22",
+                    "ref_code": "5CBD4PHX",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": null,
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "REX!@##-SEesjkKD-DJDJJDJJSDJ##RF-KJEru9rew'-df-DDFSFJKSE-operator313234": {
+                    "login": "OperatorRex",
+                    "password": "bloepfoRexzXs)P0perasto23#|",
+                    "key": "REX!@##-SEesjkKD-DJDJJDJJSDJ##RF-KJEru9rew'-df-DDFSFJKSE-operator313234",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "city": "🏙 Харьков",
+                    "reg_date": "28.04.2026 21:36",
+                    "ref_code": "FLJEQTFK",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": null,
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "ZOEKJ-8A4LE-9BEYP-4KPKH-N4-PL5": {
+                    "login": "Oew",
+                    "password": "Odod",
+                    "key": "ZOEKJ-8A4LE-9BEYP-4KPKH-N4-PL5",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "city": "🏙 Харьков",
+                    "reg_date": "28.04.2026 21:49",
+                    "ref_code": "IOZBKLJ6",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": null,
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": null
+        },
+        "8586076507": {
+            "tid": "8586076507",
+            "accounts": {
+                "7XV4K-9PYZG-2J03T-BVTJ5-CK-XSK": {
+                    "login": "OperatorRex",
+                    "password": "bloepfoRexzXs)P0perasto23#|",
+                    "key": "7XV4K-9PYZG-2J03T-BVTJ5-CK-XSK",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "city": "🏙 Харьков",
+                    "reg_date": "28.04.2026 21:37",
+                    "ref_code": "5BE1UPDQ",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": null,
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": "7XV4K-9PYZG-2J03T-BVTJ5-CK-XSK"
+        }
+    },
+    "orders": [],
+    "order_counter": 1,
+    "helpers": [],
+    "roles": {
+        "1307812467": "operator",
+        "8586076507": "admin"
+    },
+    "promos": {},
+    "expenses": [],
+    "expense_counter": 1,
+    "employees": [],
+    "employee_counter": 1,
+    "payouts": [],
+    "payout_counter": 1,
+    "order_groups": {},
+    "products": {
+        "🍀 Шишки": {
+            "1г": {
+                "price": 420,
+                "cost": 200
+            },
+            "2г": {
+                "price": 820,
+                "cost": 390
+            },
+            "3г": {
+                "price": 1150,
+                "cost": 550
+            },
+            "5г": {
+                "price": 1700,
+                "cost": 800
+            }
+        },
+        "🍫 Гашиш": {
+            "1г": {
+                "price": 500,
+                "cost": 250
+            },
+            "2г": {
+                "price": 980,
+                "cost": 480
+            },
+            "3г": {
+                "price": 1420,
+                "cost": 680
+            },
+            "5г": {
+                "price": 2370,
+                "cost": 1100
+            }
+        },
+        "💎 Мефедрон": {
+            "0.5г": {
+                "price": 550,
+                "cost": 270
+            },
+            "1г": {
+                "price": 900,
+                "cost": 430
+            },
+            "2г": {
+                "price": 1700,
+                "cost": 810
+            },
+            "3г": {
+                "price": 2400,
+                "cost": 1150
+            }
+        },
+        "⚡️ Альфа-PvP": {
+            "0.5г": {
+                "price": 500,
+                "cost": 240
+            },
+            "1г": {
+                "price": 850,
+                "cost": 410
+            },
+            "2г": {
+                "price": 1600,
+                "cost": 770
+            },
+            "3г": {
+                "price": 2200,
+                "cost": 1050
+            }
+        }
+    }
+}

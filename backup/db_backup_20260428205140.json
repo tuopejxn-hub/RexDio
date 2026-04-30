@@ -1,0 +1,1142 @@
+{
+    "users": {
+        "1307812467": {
+            "tid": "1307812467",
+            "accounts": {
+                "WZGSR-6ELL9-FU50C-9JMBE-FE-X7L": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "WZGSR-6ELL9-FU50C-9JMBE-FE-X7L",
+                    "balance": 5001200,
+                    "bonuses": 9192929298479,
+                    "purchases": 100015,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000001",
+                        "000004",
+                        "000010",
+                        "000011",
+                        "000012",
+                        "000013",
+                        "000014",
+                        "000019",
+                        "000020",
+                        "000021",
+                        "000022",
+                        "000023",
+                        "000024",
+                        "000025",
+                        "000026"
+                    ],
+                    "reg_date": "18.04.2026 19:22",
+                    "np_data": {
+                        "city": "Люботинн Харьковская область",
+                        "fio": "Ппп",
+                        "phone": "Рр",
+                        "post": "Н"
+                    },
+                    "city": "_🏙_Харьков"
+                },
+                "DN6IA-X46KX-DRKHX-1QCA3-U6-AF8": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "DN6IA-X46KX-DRKHX-1QCA3-U6-AF8",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "reg_date": "19.04.2026 19:56",
+                    "ref_code": "06S0YFYN",
+                    "invited_by": null,
+                    "referrals": [],
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "FJH8Z-9S668-KCYPZ-Z36CZ-QX-CS5": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "FJH8Z-9S668-KCYPZ-Z36CZ-QX-CS5",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "reg_date": "19.04.2026 20:02",
+                    "ref_code": "E4RYAGNA",
+                    "invited_by": null,
+                    "referrals": [],
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U": {
+                    "login": "RexOperator",
+                    "password": "рексасекасshopestr-(79Lsk2",
+                    "key": "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 3,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000036",
+                        "000037",
+                        "000038"
+                    ],
+                    "city": "_🌆_Люботин",
+                    "reg_date": "27.04.2026 10:50",
+                    "ref_code": "GPH6KPE4",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": "29.04.2026 00:36",
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": null
+        },
+        "8586076507": {
+            "tid": "8586076507",
+            "accounts": {
+                "WZGSR-6ELL9-FU50C-9JMBE-FE-X7L": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "WZGSR-6ELL9-FU50C-9JMBE-FE-X7L",
+                    "balance": 4987087,
+                    "bonuses": 9192929290379,
+                    "purchases": 100016,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000001",
+                        "000007",
+                        "000008",
+                        "000009",
+                        "000016",
+                        "000017",
+                        "000018",
+                        "000027",
+                        "000028",
+                        "000029",
+                        "000030",
+                        "000031",
+                        "000032",
+                        "000033",
+                        "000034",
+                        "000035"
+                    ],
+                    "reg_date": "18.04.2026 19:22",
+                    "np_data": {
+                        "city": "kldfglkgf",
+                        "fio": "kdfagkl",
+                        "phone": "adfkgkg",
+                        "post": "dfkag"
+                    },
+                    "city": "_🏙_Харьков"
+                },
+                "SNKXJ-8Z4QL-84IZ9-NWNG1-9P-URT": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "SNKXJ-8Z4QL-84IZ9-NWNG1-9P-URT",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 0,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [],
+                    "reg_date": "19.04.2026 19:59",
+                    "ref_code": "98F1LKR9",
+                    "invited_by": null,
+                    "referrals": [],
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "3PUZX-07DRC-IZQFX-382UY-AD-YE7": {
+                    "login": "Rex",
+                    "password": "Rex",
+                    "key": "3PUZX-07DRC-IZQFX-382UY-AD-YE7",
+                    "balance": 0,
+                    "bonuses": 700,
+                    "purchases": 2,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000005",
+                        "000006"
+                    ],
+                    "reg_date": "19.04.2026 20:00",
+                    "ref_code": "EJZOLSA0",
+                    "invited_by": null,
+                    "referrals": [],
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                },
+                "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U": {
+                    "login": "RexOperator",
+                    "password": "рексасекасshopestr-(79Lsk2",
+                    "key": "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 1,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000036"
+                    ],
+                    "city": "_🏙_Харьков",
+                    "reg_date": "27.04.2026 10:50",
+                    "ref_code": "GPH6KPE4",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": null,
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U"
+        },
+        "728960213": {
+            "tid": "728960213",
+            "accounts": {
+                "EUCPP-92BE4-TCQEC-F7G2O-TS-GFR": {
+                    "login": "Vldx",
+                    "password": "Vldx12345",
+                    "key": "EUCPP-92BE4-TCQEC-F7G2O-TS-GFR",
+                    "balance": 15000,
+                    "bonuses": 9993149,
+                    "purchases": 10000001,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000002",
+                        "000003"
+                    ],
+                    "reg_date": "18.04.2026 23:32",
+                    "np_data": {
+                        "city": "Харьковская Обл. Люботин",
+                        "fio": "Тузенько Микола Іванович",
+                        "phone": "+380934892407",
+                        "post": "2"
+                    }
+                },
+                "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U": {
+                    "login": "RexOperator",
+                    "password": "рексасекасshopestr-(79Lsk2",
+                    "key": "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U",
+                    "balance": 0,
+                    "bonuses": 0,
+                    "purchases": 3,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000036",
+                        "000037",
+                        "000038"
+                    ],
+                    "city": "_🌆_Люботин",
+                    "reg_date": "27.04.2026 10:50",
+                    "ref_code": "GPH6KPE4",
+                    "invited_by": null,
+                    "referrals": [],
+                    "payment_ban_until": "29.04.2026 00:36",
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": "1YQFC-NX0H7-4OU05-5L2R9-IM-V0U"
+        },
+        "6845282773": {
+            "tid": "6845282773",
+            "accounts": {
+                "X3A1R-1ISYY-HLPFD-KSV5V-GC-2AH": {
+                    "login": "Хуй",
+                    "password": "Залупа",
+                    "key": "X3A1R-1ISYY-HLPFD-KSV5V-GC-2AH",
+                    "balance": 0,
+                    "bonuses": 1400,
+                    "purchases": 1,
+                    "pereklads": 0,
+                    "nenahods": 0,
+                    "cart": [],
+                    "orders": [
+                        "000015"
+                    ],
+                    "reg_date": "21.04.2026 19:32",
+                    "ref_code": "AAN0YFIR",
+                    "invited_by": null,
+                    "referrals": [],
+                    "np_data": {
+                        "city": "",
+                        "fio": "Не указано",
+                        "phone": "Не указано",
+                        "post": ""
+                    }
+                }
+            },
+            "active_key": null
+        }
+    },
+    "orders": [
+        {
+            "id": "000001",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 1700,
+            "final_pay": 1700,
+            "method": "MonoBank",
+            "status": "Выдан",
+            "used_bonuses": 0
+        },
+        {
+            "id": "000002",
+            "uid": "728960213",
+            "login": "Vldx",
+            "item": "🍀 Шишки",
+            "weight": "2г",
+            "dist": "📦 Новая почта",
+            "price_uah": 820,
+            "final_pay": 685.0,
+            "method": "Баланс",
+            "status": "Выдан",
+            "used_bonuses": 6850
+        },
+        {
+            "id": "000003",
+            "uid": "728960213",
+            "login": "Vldx",
+            "item": "💎 Мефедрон",
+            "weight": "0.5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 550,
+            "final_pay": 685.0,
+            "method": "Баланс",
+            "status": "Выдан",
+            "used_bonuses": 6850
+        },
+        {
+            "id": "000004",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "3г",
+            "dist": "📦 Новая почта",
+            "price_uah": 2200,
+            "final_pay": 2354,
+            "method": "MonoBank (+7%)",
+            "status": "Выдан",
+            "used_bonuses": 0,
+            "date": "19.04.2026 19:22"
+        },
+        {
+            "id": "000005",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "📦 Новая почта",
+            "price_uah": 420,
+            "final_pay": 1372,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Выдан",
+            "used_bonuses": 0,
+            "date": "19.04.2026 20:05"
+        },
+        {
+            "id": "000006",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍫 Гашиш",
+            "weight": "2г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 980,
+            "final_pay": 1372,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Выдан",
+            "used_bonuses": 0,
+            "date": "19.04.2026 20:05"
+        },
+        {
+            "id": "000007",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍫 Гашиш",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 980,
+            "final_pay": 522,
+            "method": "Баланс (-5%)",
+            "status": "Выдан",
+            "used_bonuses": 5500,
+            "date": "19.04.2026 21:53"
+        },
+        {
+            "id": "000008",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 120,
+            "final_pay": 522,
+            "method": "Баланс (-5%)",
+            "status": "Выдан",
+            "used_bonuses": 5500,
+            "date": "19.04.2026 21:53"
+        },
+        {
+            "id": "000009",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "3г",
+            "dist": "📦 Новая почта",
+            "price_uah": 2200,
+            "final_pay": 1078,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Выдан",
+            "used_bonuses": 11000,
+            "date": "19.04.2026 22:02"
+        },
+        {
+            "id": "000010",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "📦 Новая почта",
+            "price_uah": 420,
+            "final_pay": 1134,
+            "method": "A-Bank (+7%)",
+            "status": "Отклонен",
+            "used_bonuses": 10600,
+            "date": "20.04.2026 13:42"
+        },
+        {
+            "id": "000011",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 1700,
+            "final_pay": 1134,
+            "method": "A-Bank (+7%)",
+            "status": "Выдан",
+            "used_bonuses": 10600,
+            "date": "20.04.2026 13:42"
+        },
+        {
+            "id": "000012",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 1700,
+            "final_pay": 1666,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 17000,
+            "date": "20.04.2026 13:46"
+        },
+        {
+            "id": "000013",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 1700,
+            "final_pay": 1666,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 17000,
+            "date": "20.04.2026 13:46"
+        },
+        {
+            "id": "000014",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "🏙 Центр",
+            "price_uah": 1700,
+            "final_pay": 910,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 8500,
+            "date": "20.04.2026 15:50"
+        },
+        {
+            "id": "000015",
+            "uid": "6845282773",
+            "login": "Хуй",
+            "item": "🍀 Шишки",
+            "weight": "2г",
+            "dist": "🏙 Центр",
+            "price_uah": 820,
+            "final_pay": 877,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает оплаты",
+            "used_bonuses": 0,
+            "date": "21.04.2026 19:41"
+        },
+        {
+            "id": "000016",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 1700,
+            "final_pay": 1615,
+            "method": "Баланс (-5%)",
+            "status": "Выдан",
+            "used_bonuses": 0,
+            "date": "21.04.2026 20:46"
+        },
+        {
+            "id": "000017",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "Качественная синта, лучшая на рынке",
+            "dist": "📦 Новая почта",
+            "price_uah": 500,
+            "final_pay": 492,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 4600,
+            "date": "21.04.2026 20:47"
+        },
+        {
+            "id": "000018",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "📦 Новая почта",
+            "price_uah": 420,
+            "final_pay": 492,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 4600,
+            "date": "21.04.2026 20:47"
+        },
+        {
+            "id": "000019",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 1700,
+            "final_pay": 1819,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает оплаты",
+            "used_bonuses": 0,
+            "date": "22.04.2026 09:30"
+        },
+        {
+            "id": "000020",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "🏙 Центр",
+            "price_uah": 420,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000021",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "0.5г",
+            "dist": "🏙 Центр",
+            "price_uah": 500,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000022",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "🏙 Центр",
+            "price_uah": 1700,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000023",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "0.5г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 500,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000024",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 420,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000025",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "🍫 Гашиш",
+            "weight": "5г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 980,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Оплачен, выдача",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000026",
+            "uid": "1307812467",
+            "login": "Rex",
+            "item": "💎 Мефедрон",
+            "weight": "3г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 2400,
+            "final_pay": 3391,
+            "method": "USDT TRC20 (-2%)",
+            "status": "Ожидает подтверждения",
+            "used_bonuses": 34600,
+            "date": "25.04.2026 21:08"
+        },
+        {
+            "id": "000027",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 420,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000028",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "💎 Мефедрон",
+            "weight": "0.5г",
+            "dist": "📦 Новая почта",
+            "price_uah": 550,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000029",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "1г",
+            "dist": "🏭 ХТЗ",
+            "price_uah": 420,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000030",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000031",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000032",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000033",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000034",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000035",
+            "uid": "8586076507",
+            "login": "Rex",
+            "item": "🍀 Шишки",
+            "weight": "5г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 1700,
+            "final_pay": 11010,
+            "method": "Баланс (-5%)",
+            "status": "Оплачено (Баланс)",
+            "used_bonuses": 0,
+            "date": "26.04.2026 21:35"
+        },
+        {
+            "id": "000036",
+            "uid": "1307812467",
+            "login": "RexOperator",
+            "item": "🍀 Шишки",
+            "weight": "/book",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 820,
+            "final_pay": 877,
+            "method": "A-Bank (+7%)",
+            "status": "Отклонен",
+            "used_bonuses": 0,
+            "date": "27.04.2026 10:59"
+        },
+        {
+            "id": "000037",
+            "uid": "728960213",
+            "login": "RexOperator",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "1г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 850,
+            "final_pay": 1819,
+            "method": "MonoBank (+7%)",
+            "status": "Выдан",
+            "used_bonuses": 0,
+            "date": "28.04.2026 20:23"
+        },
+        {
+            "id": "000038",
+            "uid": "728960213",
+            "login": "RexOperator",
+            "item": "⚡️ Альфа-PvP",
+            "weight": "1г",
+            "dist": "⛰ Холодная гора",
+            "price_uah": 850,
+            "final_pay": 1819,
+            "method": "MonoBank (+7%)",
+            "status": "Ожидает оплаты",
+            "used_bonuses": 0,
+            "date": "28.04.2026 20:23"
+        }
+    ],
+    "order_counter": 39,
+    "helpers": [],
+    "products": {
+        "🍀 Шишки": {
+            "1г": {
+                "price": 420,
+                "cost": 120,
+                "photo_id": "AgACAgIAAxkBAAIRI2nlCyhKk56Fp2chU1mSWNUMcsSZAAJfFWsbJ04oSzNnva8k2mTZAQADAgADeQADOwQ"
+            },
+            "3г": {
+                "price": 1150,
+                "cost": 360
+            },
+            "5г": {
+                "price": 1700,
+                "cost": 600
+            },
+            "2г": {
+                "price": 820,
+                "cost": 240
+            }
+        },
+        "🍫 Гашиш": {
+            "1г": {
+                "price": 500,
+                "cost": 120,
+                "photo_id": "AgACAgIAAxkBAAIS12nmEHmRcRJppGGkFnX8I5G5ylW3AAKnGGsbuT4xS_xOwgnO-Dc3AQADAgADeQADOwQ"
+            },
+            "2г": {
+                "price": 980,
+                "cost": 240
+            },
+            "3г": {
+                "price": 1420,
+                "cost": 360
+            },
+            "5г": {
+                "price": 980,
+                "cost": 600
+            }
+        },
+        "💎 Мефедрон": {
+            "0.5г": {
+                "price": 550,
+                "cost": 75
+            },
+            "1г": {
+                "price": 900,
+                "cost": 150
+            },
+            "2г": {
+                "price": 1700,
+                "cost": 300
+            },
+            "3г": {
+                "price": 2400,
+                "cost": 450
+            }
+        },
+        "⚡️ Альфа-PvP": {
+            "1г": {
+                "price": 850,
+                "cost": 140
+            },
+            "2г": {
+                "price": 1600,
+                "cost": 280
+            },
+            "3г": {
+                "price": 2200,
+                "cost": 420
+            },
+            "0.5г": {
+                "price": 500,
+                "cost": 70
+            }
+        }
+    },
+    "expenses": [
+        {
+            "id": 1,
+            "amount": 55554,
+            "description": "ЗП/выплата сотруднику (ID 1): Зп за месяц, + бонус",
+            "category": "salary",
+            "employee_id": 1,
+            "date": "19.04.2026 20:48"
+        },
+        {
+            "id": 2,
+            "amount": 20000,
+            "description": "Хост, оплата серверов, расход на ресурс",
+            "category": "logistics",
+            "employee_id": null,
+            "date": "19.04.2026 21:07"
+        },
+        {
+            "id": 3,
+            "amount": 20000,
+            "description": "ЗП/выплата сотруднику (ID 2): Аванс",
+            "category": "salary",
+            "employee_id": 2,
+            "date": "19.04.2026 21:08"
+        },
+        {
+            "id": 4,
+            "amount": 100,
+            "description": "стафф",
+            "category": "supplies",
+            "employee_id": null,
+            "date": "19.04.2026 21:56"
+        },
+        {
+            "id": 5,
+            "amount": 80000,
+            "description": "ЗП/выплата сотруднику (ID 2): бонус",
+            "category": "salary",
+            "employee_id": 2,
+            "date": "19.04.2026 21:57"
+        },
+        {
+            "id": 6,
+            "amount": 1000,
+            "description": "ЗП/выплата сотруднику (ID 4): Аванс",
+            "category": "salary",
+            "employee_id": 4,
+            "date": "22.04.2026 12:15"
+        }
+    ],
+    "expense_counter": 7,
+    "employees": [
+        {
+            "id": 1,
+            "tg_id": "728960213",
+            "name": "Владосик",
+            "role": "Оператор",
+            "salary_type": "fixed",
+            "rate": 50000,
+            "added_date": "19.04.2026 20:47",
+            "active": false
+        },
+        {
+            "id": 2,
+            "tg_id": "728960213",
+            "name": "Влад",
+            "role": "Техспециалист",
+            "salary_type": "fixed",
+            "rate": 100000,
+            "added_date": "19.04.2026 21:07",
+            "active": true
+        },
+        {
+            "id": 3,
+            "tg_id": "1307812467",
+            "name": "педофил",
+            "role": "Хост",
+            "salary_type": "per_klad",
+            "rate": 70,
+            "added_date": "19.04.2026 22:07",
+            "active": true
+        },
+        {
+            "id": 4,
+            "tg_id": "0",
+            "name": "Vlad",
+            "role": "Кладмен",
+            "salary_type": "fixed",
+            "rate": 20000,
+            "added_date": "22.04.2026 12:14",
+            "active": true
+        },
+        {
+            "id": 5,
+            "tg_id": "E",
+            "name": "F",
+            "role": "Оператор",
+            "salary_type": "fixed",
+            "rate": 40000,
+            "added_date": "27.04.2026 10:51",
+            "active": true
+        },
+        {
+            "id": 6,
+            "tg_id": "0",
+            "name": "Rex",
+            "role": "Саппорт",
+            "salary_type": "fixed",
+            "rate": 6,
+            "added_date": "27.04.2026 12:09",
+            "active": true
+        },
+        {
+            "id": 7,
+            "tg_id": "D",
+            "name": "D",
+            "role": "Кладмен",
+            "salary_type": "per_klad",
+            "rate": 20,
+            "added_date": "28.04.2026 17:47",
+            "active": true
+        }
+    ],
+    "employee_counter": 8,
+    "payouts": [
+        {
+            "id": 1,
+            "employee_id": 1,
+            "amount": 55554,
+            "comment": "Зп за месяц, + бонус",
+            "date": "19.04.2026 20:48"
+        },
+        {
+            "id": 2,
+            "employee_id": 2,
+            "amount": 20000,
+            "comment": "Аванс",
+            "date": "19.04.2026 21:08"
+        },
+        {
+            "id": 3,
+            "employee_id": 2,
+            "amount": 80000,
+            "comment": "бонус",
+            "date": "19.04.2026 21:57"
+        },
+        {
+            "id": 4,
+            "employee_id": 4,
+            "amount": 1000,
+            "comment": "Аванс",
+            "date": "22.04.2026 12:15"
+        }
+    ],
+    "payout_counter": 5,
+    "promos": {
+        "4EUW22VT": {
+            "amount": 234,
+            "uses_left": 33,
+            "uses_total": 34,
+            "created": "26.04.2026 22:04",
+            "activated_by": [
+                "8586076507"
+            ]
+        }
+    },
+    "roles": {
+        "8586076507": "operator",
+        "1307812467": "operator",
+        "728960213": "operator"
+    },
+    "order_groups": {
+        "000036": {
+            "orders": [
+                "000036"
+            ],
+            "uid": "1307812467",
+            "login": "RexOperator",
+            "method": "A-Bank (+7%)",
+            "final": 877,
+            "items": [
+                {
+                    "n": "🍀 Шишки",
+                    "w": "/book",
+                    "id": "000036"
+                }
+            ],
+            "confirmed": []
+        },
+        "000037": {
+            "orders": [
+                "000037",
+                "000038"
+            ],
+            "uid": "728960213",
+            "login": "RexOperator",
+            "method": "MonoBank (+7%)",
+            "final": 1819,
+            "items": [
+                {
+                    "n": "⚡️ Альфа-PvP",
+                    "w": "1г",
+                    "id": "000037"
+                },
+                {
+                    "n": "⚡️ Альфа-PvP",
+                    "w": "1г",
+                    "id": "000038"
+                }
+            ],
+            "confirmed": []
+        }
+    }
+}
